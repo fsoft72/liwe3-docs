@@ -1,0 +1,11 @@
+{
+	"name": "liwe3-docs",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"deploy": "./deploy.sh"
+	},
+	"devDependencies": {
+		"cf": "^1.4.0"
+	}
+}

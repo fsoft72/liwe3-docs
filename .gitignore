@@ -1,0 +1,4 @@
+.venv/
+.cloudflare/
+node_modules/
+site/
